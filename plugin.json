@@ -1,0 +1,22 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "telegram",
+  "displayName": "Telegram",
+  "version": "1.0.0",
+  "description": "Local, read-first Telegram MTProto MCP server with folder triage, FTS5 archive search, forum topics, media downloads, and safe drafts.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Check my Telegram unread messages and summarize the highest-signal items with links",
+    "Sync my Telegram trading folder into the local index and search for recent BTC and macro catalysts",
+    "Pull the full thread for the latest unread message in my primary group and draft a reply without sending"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "telegram",
+    "mtproto",
+    "messaging",
+    "trading",
+    "research",
+    "mcp"
+  ]
+}

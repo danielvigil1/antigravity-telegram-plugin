@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+*.session*
+credentials.json
+policy.json
+index.sqlite*
+downloads/
+.DS_Store

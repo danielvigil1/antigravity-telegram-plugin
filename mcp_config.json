@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "telegram": {
+      "command": "/bin/sh",
+      "args": ["${PLUGIN_ROOT}/scripts/run-mcp.sh"],
+      "timeoutSeconds": 180
+    }
+  }
+}
